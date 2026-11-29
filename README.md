@@ -6,7 +6,11 @@
 各種センサー（気圧、超音波高度、IMU、GPS、パワーメーター等）から送信されるUART通信データを解析し、フリーズや遅延のない滑らかな計器アニメーションをリアルタイムに描画します。
 
 ##  デモ
-![https://github.com/user-attachments/assets/d39fa7e6-c905-4997-a856-8617bbb4933b](画像のURL等を記載)
+<img width="1108" height="1477" alt="ACMPanel" src="https://github.com/user-attachments/assets/d76719d8-c685-49a1-a3be-3c8e2c85ec13" />
+
+
+https://github.com/user-attachments/assets/692f3ca3-0224-4a0d-9637-43296fa0b8f8
+
 
 ##  使用技術・開発環境
 *   **ハードウェア:** ESP32-S3 (CrowPanel 7インチ)
